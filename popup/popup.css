@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body { width: 380px; max-height: 560px; margin: 0; padding: 14px; color: #222; font: 13px Arial, sans-serif; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+h1 { margin: 0; font-size: 18px; }
+button, select, input { font: inherit; }
+button { padding: 6px 8px; cursor: pointer; }
+#message { min-height: 16px; margin: 8px 0; color: #a22; }
+.filters { display: flex; gap: 8px; margin-bottom: 8px; }
+#search { flex: 1; min-width: 0; padding: 6px; }
+#clips { max-height: 370px; overflow-y: auto; }
+.clip { padding: 10px 0; border-top: 1px solid #ddd; }
+.clip.unread { border-left: 3px solid #219653; padding-left: 8px; }
+.clip-title { display: block; margin: 4px 0; color: #1558a6; overflow-wrap: anywhere; }
+.meta { color: #666; font-size: 11px; }
+.actions { display: flex; gap: 5px; margin-top: 6px; }
+.actions button { padding: 4px 6px; }
+footer { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 10px; }

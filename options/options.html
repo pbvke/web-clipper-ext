@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Настройки Web Clipper</title>
+  <style>
+    body { max-width: 460px; margin: 32px auto; padding: 0 16px; color: #222; font: 14px Arial, sans-serif; }
+    label { display: block; margin: 16px 0; }
+    input[type="number"] { display: block; width: 100px; margin-top: 5px; padding: 6px; }
+    input[type="color"] { display: block; margin-top: 5px; }
+    button { padding: 8px 12px; }
+    #message { min-height: 1.4em; }
+  </style>
+</head>
+<body>
+  <h1>Настройки</h1>
+  <form id="settings-form">
+    <label>Цвет бейджа <input id="badge-color" type="color"></label>
+    <label>Максимум записей <input id="max-items" type="number" min="10" max="200" required></label>
+    <label><input id="auto-read" type="checkbox"> Отмечать прочитанной при переходе</label>
+    <button type="submit">Сохранить</button>
+  </form>
+  <p id="message" role="status"></p>
+  <script type="module" src="options.js"></script>
+</body>
+</html>
